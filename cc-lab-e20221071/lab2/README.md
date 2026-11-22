@@ -2,10 +2,10 @@
 
 Copy this template to `cc-lab-YOUR_ID/lab2/README.md` in your own repository. Follow [the instructions](lab2-instruction.md). Put your screenshots in `lab2/images/` with the file names below.
 
-- **Student name:**
-- **Student ID:**
-- **Learner Lab user name:**
-- **Date completed:**
+- **Student name:** **Din Rasy**
+- **Student ID:** **e20221071**
+- **Learner Lab user name:** **voclabs/user5571528=DIN_RASY**
+- **Date completed:** **2026-11-20**
 
 ---
 
